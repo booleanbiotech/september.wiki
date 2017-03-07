@@ -1,5 +1,9 @@
 Welcome to the september wiki!
 
+Dashboard
+---------
+https://dashboard-september.appspot.com
+
 Embed
 -----
 https://github.com/booleanbiotech/september/blob/master/apartment_particle_counting.ipynb
